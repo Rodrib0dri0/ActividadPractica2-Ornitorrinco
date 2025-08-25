@@ -24,8 +24,8 @@ public class OrniVerde extends PapaCastor implements MamaPata {
 
     public void tocarGuitorgan() {
 
-        super.tocarGuitarra();//usa el metodo de padre castor
-        this.tocarOrgano(); //usa el metodo sobreescrito de mama pata que tengo en esta clase 
+        super.tocarGuitarra();
+        this.tocarOrgano(); 
 
         System.out.println("cuac cuac...!");
 

@@ -28,7 +28,7 @@ public class Ornitorrinco {
         } catch (ArrayIndexOutOfBoundsException e) {
             System.out.println("Índice fuera de rango.");
         } finally {
-            System.out.println("Los ornitoHermanos juntos al fin...");
+            System.out.println("Los ornito hermanos juntos al fin...");
         }
         List<OrniAzul> nadadores = new ArrayList<>();
         if (blue instanceof OrniAzul) {
@@ -38,16 +38,21 @@ public class Ornitorrinco {
             nadadores.add(blui);
         }
 
-        Comparator<PapaCastor> comparador = new Comparator<PapaCastor>() {
+        Comparator<OrniAzul> comparador = new Comparator<OrniAzul>() {
+ 
             @Override
-            public int compare(PapaCastor a, PapaCastor b) {
-                return Integer.compare(a.getVelocidad(), b.getVelocidad());
+            public int compare(OrniAzul t, OrniAzul t1) {
+                return Integer.compare(t.getVelocidad(), t1.getVelocidad());
             }
         };
+        
         Collections.sort(nadadores, comparador);
+        
         Iterator<OrniAzul> it = nadadores.iterator();
+        
         while (it.hasNext()) {
-            System.out.println(it.hasNext());
+            OrniAzul orni = it.next();
+            System.out.println(orni);
         }
     }
 
