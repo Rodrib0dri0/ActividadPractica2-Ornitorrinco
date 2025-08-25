@@ -1,10 +1,7 @@
-
 package ornitorrinco;
 
-
 public class PapaCastor {
-    
-    
+
     private double LongCola;
     private int velocidad;
 
@@ -33,23 +30,21 @@ public class PapaCastor {
     public String toString() {
         return "PapaCastor{" + "LongCola=" + LongCola + ", velocidad=" + velocidad + '}';
     }
-    
-    
-     
-   public void tocarGuitarra() {
-   
+
+    public void tocarGuitarra() {
+
         for (int i = 0; i < 3; i++) {
-       
-        // Multiplicamos por 6 y sumamos 1 para que sea 1..6
-        int cuerda = (int)(Math.random() * 6) + 1;
-        System.out.println("toca cuerda " + cuerda);
+
+            // Multiplicamos por 6 y sumamos 1 para que sea 1..6
+            int cuerda = (int) (Math.random() * 6) + 1;
+            System.out.println("toca cuerda " + cuerda);
         }
-   }
-    
-   public void nadar() {
-   
-       System.out.println("Papa castor nadando");
-   
-   }
-    
+    }
+
+    public void nadar() {
+
+        System.out.println("Papa castor nadando");
+
+    }
+
 }
