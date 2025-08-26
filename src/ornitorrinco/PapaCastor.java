@@ -35,7 +35,6 @@ public class PapaCastor {
 
         for (int i = 0; i < 3; i++) {
 
-            // Multiplicamos por 6 y sumamos 1 para que sea 1..6
             int cuerda = (int) (Math.random() * 6) + 1;
             System.out.println("toca cuerda " + cuerda);
         }

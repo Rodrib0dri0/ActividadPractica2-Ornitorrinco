@@ -11,12 +11,12 @@ public class Ornitorrinco {
         pechin.tocarGuitarra();
         pechin.tocarGuitorgan();
 
-        OrniAzul blue = new OrniAzul(4.5, 6, 8);
+        OrniAzul blue = new OrniAzul(4.5, 6, 8, "blue");
 
         blue.nadar();
         blue.tocarGuitarra();
 
-        OrniAzul blui = new OrniAzul(4, 6, 7);
+        OrniAzul blui = new OrniAzul(4, 7, 7, "blui");
         blui.nadar();
         blui.tocarGuitarra();
 
@@ -30,29 +30,31 @@ public class Ornitorrinco {
         } finally {
             System.out.println("Los ornito hermanos juntos al fin...");
         }
-        List<OrniAzul> nadadores = new ArrayList<>();
+        List<OrniAzul> mejoresNadadores = new ArrayList<>();
         if (blue instanceof OrniAzul) {
-            nadadores.add(blue);
+            mejoresNadadores.add(blue);
         }
         if (blui instanceof OrniAzul) {
-            nadadores.add(blui);
+            mejoresNadadores.add(blui);
         }
 
         Comparator<OrniAzul> comparador = new Comparator<OrniAzul>() {
- 
+
             @Override
             public int compare(OrniAzul t, OrniAzul t1) {
-                return Integer.compare(t.getVelocidad(), t1.getVelocidad());
+                return Integer.compare(t.getPropulsion(), t1.getPropulsion());
             }
         };
-        
-        Collections.sort(nadadores, comparador);
-        
-        Iterator<OrniAzul> it = nadadores.iterator();
-        
+
+        Collections.sort(mejoresNadadores, comparador);
+
+        Iterator<OrniAzul> it = mejoresNadadores.iterator();
+
+        System.out.println("----------TOP 2---------");
         while (it.hasNext()) {
             OrniAzul orni = it.next();
-            System.out.println(orni);
+            System.out.println(orni.getNombre() + " Propulsion: " + orni.getPropulsion());
+
         }
     }
 
